@@ -1,7 +1,7 @@
 # Spec Engineer Template Mission
 
 **Template**: template-spec-engineer-aget
-**Version**: 3.39.0
+**Version**: 3.39.1
 **Date**: 2025-12-27
 
 ---
