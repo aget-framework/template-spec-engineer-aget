@@ -2,7 +2,7 @@
 
 > Transform requirements into formal specifications using EARS methodology
 
-**Version**: v3.40.1 | **Archetype**: Spec-Engineer | **Skills**: 41 installed; 29 required universal
+**Version**: v3.40.2 | **Archetype**: Spec-Engineer | **Skills**: 41 installed; 29 required universal
 
 ---
 
@@ -61,28 +61,37 @@ See: [`ontology/ONTOLOGY_spec_engineer.yaml`](ontology/ONTOLOGY_spec_engineer.ya
 
 ## Quick Start
 
+Once, a Python environment with the two packages the checks need:
+
 ```bash
-# 1. Clone the template
+python3 -m venv ~/.venvs/aget
+source ~/.venvs/aget/bin/activate
+python3 -m pip install pytest pyyaml
+```
+
+In every new terminal window, run the `source` line again first.
+
+Fetch the template:
+
+```bash
 git clone https://github.com/aget-framework/template-spec-engineer-aget.git my-spec-engineer-agent
 cd my-spec-engineer-agent
-
-# 2. Configure identity
-# Edit .aget/version.json:
-#   "agent_name": "my-spec-engineer-agent"
-#   "domain": "specification-engineering"   # keep this value: tests/test_identity.py requires it
-
-# 3. Verify setup
-python3 -m pytest tests/ -v
-# Expected: All tests passing
 ```
+
+In `.aget/version.json`, change `"agent_name"` to `"my-spec-engineer-agent"` and keep every other line: the tests check them. Then test it:
+
+```bash
+python3 -m pytest tests/ -v
+```
+
+All tests should pass. Open your CLI agent from this same window and say "wake up".
 
 ### Try the Skills
 
-```bash
-# In Claude Code CLI
-/aget-validate-spec         # Check a specification
-/aget-generate-requirement  # Create EARS requirement
-```
+In your CLI agent:
+
+- `/aget-validate-spec`: Check a specification
+- `/aget-generate-requirement`: Create EARS requirement
 
 ---
 
@@ -114,7 +123,7 @@ Skills are provided by the template. Agents and rules directories are scaffolded
 
 | Attribute | Value |
 |-----------|-------|
-| **Framework** | [AGET v3.40.1](https://github.com/aget-framework/aget) |
+| **Framework** | [AGET v3.40.2](https://github.com/aget-framework/aget) |
 | **Archetype** | Spec-Engineer |
 | **Skills** | 41 installed (29 required universal + 12 additional); see `.claude/skills/` |
 | **Ontology** | 7 concepts, 2 clusters |
@@ -142,4 +151,4 @@ Skills are provided by the template. Agents and rules directories are scaffolded
 
 **AGET Framework** | Apache 2.0 | [Issues](https://github.com/aget-framework/aget/issues)
 
-AGET version: 3.40.1
+AGET version: 3.40.2
