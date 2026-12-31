@@ -14,9 +14,9 @@ The Spec-Engineer archetype brings **requirements engineering rigor** to specifi
 - **Requirement generation** — Transform informal needs into formal EARS-pattern requirements
 - **Traceability** — Connect requirements to implementation with verifiable links
 
-**For evaluators**: If you need an AI that can formalize requirements into aerospace-grade specifications, the Spec-Engineer archetype brings EARS methodology to your requirements process.
+**For evaluators**: If you need an AI that can formalize requirements into specifications, the Spec-Engineer archetype brings EARS methodology to your requirements process.
 
-**Domain knowledge that compounds**: Spec-engineer agents build persistent understanding of your requirements landscape — specification patterns, domain terminology, and validation criteria. Unlike tools that start fresh each session, your agent accumulates specification context that makes each requirement more precise and each validation more thorough.
+**Domain knowledge in files**: What an agent records goes into plain files that you can read and correct, so that a later session can use it. Whether those records are right is for you to judge.
 
 ---
 
@@ -103,7 +103,6 @@ In your CLI agent:
 | **Validation** | Human intuition | Systematic ambiguity detection |
 | **Testability** | Hoped for | Verified at specification time |
 | **Patterns** | Ad-hoc | Ubiquitous, event-driven, state-driven |
-| **Domain memory** | Starts fresh each session | Accumulates specification expertise over time |
 
 ---
 
